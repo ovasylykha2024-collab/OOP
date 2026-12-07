@@ -1,0 +1,8 @@
+2026-12-07T10:18:36 | User #1: Bohdan (bohdan@itcollege.lviv.ua) | letters=6
+2026-12-07T10:18:36 | User #2: Marta (marta@itcollege.lviv.ua) | letters=5
+2026-12-07T10:18:36 | User #4: Anonymous (anonymous@itcollege.lviv.ua) | letters=9
+2026-12-07T10:18:36 | User #5: Oleksandr (oleksandr@itcollege.lviv.ua) | letters=9
+2026-12-07T10:19:48 | User #1: Bohdan (bohdan@itcollege.lviv.ua) | letters=6
+2026-12-07T10:19:48 | User #2: Olena (olena@itcollege.lviv.ua) | letters=5
+2026-12-07T10:19:48 | User #4: Anonymous (anonymous@itcollege.lviv.ua) | letters=9
+2026-12-07T10:19:48 | User #5: Oleksandr (oleksandr@itcollege.lviv.ua) | letters=9
